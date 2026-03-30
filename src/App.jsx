@@ -43,9 +43,9 @@ function App() {
                         </span>
                     </h1>
                     <p className="animate-fade-in-up-3 text-xl md:text-2xl text-[hsl(220,10%,65%)] max-w-2xl mt-8 font-light border-l-4 border-[hsl(35,90%,55%)] pl-6 text-left">
-                        SHORT DESCRIPTION OF THE PROJECT. Lorem ipsum dolor sit
-                        amet, consectetur adipiscing elit. Sed do eiusmod tempor
-                        incididunt ut labore et dolore magna aliqua.
+                        InkBot automates the process of marking wall lines on
+                        framing sites, helping streamline the framing workflow
+                        and reduce manual effort.
                     </p>
                 </div>
             </section>
@@ -259,9 +259,8 @@ function App() {
                                         User Manual
                                     </h4>
                                     <p className="text-sm text-[hsl(220,10%,65%)] mb-6 font-light">
-                                        Comprehensive documentation covering
-                                        assembly procedures, safety protocols,
-                                        and structural analysis.
+                                        A guide covering setup, operation, and
+                                        basic use of the Inkbot system.
                                     </p>
                                     <a
                                         href={manual}

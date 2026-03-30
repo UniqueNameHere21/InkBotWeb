@@ -111,7 +111,7 @@ function App() {
                                             DIMENSIONS
                                         </h4>
                                         <p className="font-semibold text-lg">
-                                            [Insert Dimensions]
+                                            X x Y m
                                         </p>
                                     </div>
                                 </div>

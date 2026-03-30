@@ -24,17 +24,6 @@ function App() {
                         />
                         <h2>InkBot</h2>
                     </div>
-                    <div className="hidden md:flex gap-8 text-sm font-semibold tracking-widest text-[hsl(220,10%,65%)] uppercase">
-                        <button className="hover:text-[hsl(35,90%,55%)] transition-colors">
-                            Video
-                        </button>
-                        <button className="hover:text-[hsl(35,90%,55%)] transition-colors">
-                            Manual
-                        </button>
-                        <button className="hover:text-[hsl(35,90%,55%)] transition-colors">
-                            Gallery
-                        </button>
-                    </div>
                 </div>
             </nav>
             <section className="relative min-h-[90vh] flex flex-col items-center justify-center pt-16 z-10">

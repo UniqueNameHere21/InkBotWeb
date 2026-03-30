@@ -16,7 +16,7 @@ function App() {
         <>
             <nav className="fixed top-0 left-0 right-0 z-50 border-b border-[hsl(220,15%,25%,0.5)] bg-[hsl(220,15%,10%,0.8)] backdrop-blur-md">
                 <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-                    <div className="flex items-center gap-2 text-[hsl(35,90%,55%)] font-bold text-xl tracking-wider">
+                    <div className="flex items-center gap-2 font-bold text-xl tracking-wider">
                         <img
                             src={logo}
                             alt="InkBot Logo"

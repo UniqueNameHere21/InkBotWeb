@@ -1,16 +1,93 @@
 import logo from "./assets/inkbot_512x512px.png";
 import splash from "./assets/splash.jpeg";
 import manual from "./assets/InkBotUserManual.pdf";
-import img1 from "./assets/one.jpeg";
-import img2 from "./assets/two.jpg";
-import img3 from "./assets/three.jpeg";
-import img4 from "./assets/four.jpg";
-import img5 from "./assets/five.jpeg";
-import img6 from "./assets/six.jpeg";
+import img1 from "./assets/one.png";
+import img2 from "./assets/two.png";
+import img3 from "./assets/three.png";
+import img4 from "./assets/four.png";
+import img5 from "./assets/five.png";
+import img6 from "./assets/six.png";
+import img7 from "./assets/seven.png";
+import img8 from "./assets/eight.png";
+import img9 from "./assets/nine.png";
+import img10 from "./assets/ten.jpg";
+import img11 from "./assets/eleven.webp";
+import img12 from "./assets/twelve.webp";
 import "./App.css";
 
 function App() {
-    const images = [img1, img2, img3, img4, img5, img6];
+    const images = [
+        {
+            img: img1,
+            title: "SolidWorks Finite Element Analysis (Min FoS = 1.3)",
+            description:
+                "The SolidWorks Finite Element Analysis (FEA) confirms the structural reliability of the chassis with a minimum Factor of Safety (FoS) of 1.3. This validation was performed under simulated stall torque conditions, an extreme edge-case that is highly unlikely to manifest during standard autonomous operation",
+        },
+        {
+            img: img2,
+            title: "SolidWorks Assembly - Isometric View",
+            description:
+                "The isometric view showcases the fully integrated SolidWorks assembly of the InkBot Prototype 2, highlighting the modular 3D-printed chassis and the precision linear gantry. This design facilitates autonomous residential floor layout through a high-torque differential drive system and integrated sensor housing for accurate localization.",
+        },
+        {
+            img: img3,
+            title: "SolidWorks Assembly - Right Side View",
+            description: "",
+        },
+        {
+            img: img4,
+            title: "SolidWorks Assembly - Top View",
+            description: "",
+        },
+        {
+            img: img5,
+            title: "SolidWorks Assembly - Isometric Exlpoded View (No Fasteners)",
+            description:
+                "This isometric exploded view reveals the internal component layout and material distribution of the InkBot Prototype 2 assembly. Structural components are fabricated from grey PLA while yellow TPU is utilized for the drive wheels, with all fasteners omitted to maintain visual clarity of the internal subsystems.",
+        },
+        {
+            img: img6,
+            title: "SolidWorks Assembly - Isometric Exlpoded View (No Fasteners)",
+            description:
+                "This isometric exploded view reveals the internal component layout and material distribution of the InkBot Prototype 2 assembly. Structural components are fabricated from grey PLA while yellow TPU is utilized for the drive wheels, fasteners are shown in light grey.",
+        },
+        {
+            img: img7,
+            title: "SolidWorks Assembly - Prototype 1",
+            description:
+                "The SolidWorks assembly for Prototype 1 represents the project's initial proof-of-concept stage, designed purely to validate the mechanics of the two-wheel differential drive movement. This foundational iteration allowed for the testing of basic locomotion and steering logic before progressing to the more advanced, site-ready Prototype 2.",
+        },
+        {
+            img: img8,
+            title: "Bambu Studios 3D-Printing Preparation",
+            description:
+                "The Bambu Studio interface displays the 3D-printing preparation for an InkBot Prototype 2 component, utilizing tree-like support structures to maintain the geometric fidelity of the complex chassis design. This slicing stage configures toolpaths for the ruggedized PLA material to ensure the structural integrity required for autonomous jobsite navigation.",
+        },
+        {
+            img: img9,
+            title: "Bambu Studio - High Strength Modifiers",
+            description:
+                "The Bambu Studio interface illustrates the strategic placement of high-strength modifiers, indicated by the yellow, slightly transparent shapes. These modifiers are integrated at critical connections and potential weak points to maximize the structural integrity of the 3D-printed components during assembly and jobsite operation.",
+        },
+        {
+            img: img10,
+            title: "Sharpie Legibility Testing",
+            description:
+                "The Sharpie legibility test evaluates marking performance on common subfloor surfaces, specifically plywood and concrete. The marker was left uncapped for the indicated 0, 20, and 40-minute intervals between markings to assess ink durability and visibility during operation.",
+        },
+        {
+            img: img11,
+            title: "Mobile App - Floor Plan Upload",
+            description:
+                "DXF floor plan files can be uploaded to the mobile app to be converted into instructions for the InkBot to mark on the jobsite.",
+        },
+        {
+            img: img12,
+            title: "Mobile App - Point Marking Preview",
+            description:
+                "Preview interface for reviewing, selecting, and editing the points to be marked by the InkBot.",
+        },
+    ];
 
     return (
         <>
@@ -108,10 +185,10 @@ function App() {
                                     </div>
                                     <div>
                                         <h4 className="font-mono text-xs text-[hsl(220,10%,65%)] tracking-wider mb-1">
-                                            DIMENSIONS
+                                            DIMENSIONS (L x W x H)
                                         </h4>
-                                        <p className="font-semibold text-lg">
-                                            X x Y m
+                                        <p className="font-semibold text-md">
+                                            454 mm x 286 mm x 301 mm
                                         </p>
                                     </div>
                                 </div>
@@ -144,10 +221,10 @@ function App() {
                                     </div>
                                     <div>
                                         <h4 className="font-mono text-xs text-[hsl(220,10%,65%)] tracking-wider mb-1">
-                                            WEIGHT
+                                            MASS
                                         </h4>
-                                        <p className="font-semibold text-lg">
-                                            X kg
+                                        <p className="font-semibold text-md">
+                                            4.2 kg (9.25 lbs)
                                         </p>
                                     </div>
                                 </div>
@@ -198,8 +275,8 @@ function App() {
                                         <h4 className="font-mono text-xs text-[hsl(220,10%,65%)] tracking-wider mb-1">
                                             BATTERY LIFE
                                         </h4>
-                                        <p className="font-semibold text-lg">
-                                            X Hours
+                                        <p className="font-semibold text-md">
+                                            2.5 Hours
                                         </p>
                                     </div>
                                 </div>
@@ -230,8 +307,8 @@ function App() {
                                         <h4 className="font-mono text-xs text-[hsl(220,10%,65%)] tracking-wider mb-1">
                                             Working Speed
                                         </h4>
-                                        <p className="font-semibold text-lg">
-                                            X
+                                        <p className="font-semibold text-md">
+                                            0.2 m/s
                                         </p>
                                     </div>
                                 </div>
@@ -321,20 +398,31 @@ function App() {
                     <div class="w-24 h-1 bg-[hsl(35,90%,55%)] mx-auto shadow-[0_0_10px_rgba(245,158,11,0.5)]"></div>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-12">
-                    {images.map((src, idx) => (
-                        <div
-                            key={idx}
-                            className="group relative aspect-square bg-[hsl(220,15%,14%)] border border-[hsl(220,15%,25%)] overflow-hidden cursor-pointer hover:border-[hsl(35,90%,55%)] transition-colors duration-300"
-                        >
-                            <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-[hsl(35,90%,55%)] to-transparent z-10 opacity-50 pointer-events-none"></div>
-                            <div className="absolute inset-0 flex flex-col items-center justify-center p-2 text-center z-20">
+                    {images.map((img, idx) => (
+                        <div className="flex flex-col">
+                            <div
+                                key={idx}
+                                className="group flex items-center justify-center bg-[hsl(220,15%,14%)] border border-[hsl(220,15%,25%)] p-2 cursor-pointer hover:border-[hsl(35,90%,55%)] transition-colors duration-300"
+                                style={{
+                                    minHeight: "200px",
+                                    minWidth: "200px",
+                                }} // optional: for consistent grid sizing
+                            >
                                 <img
-                                    src={src}
+                                    src={img.img}
                                     alt={`Project Photo ${idx + 1}`}
-                                    className="w-full h-full object-cover"
+                                    className="max-h-80 max-w-full object-contain"
+                                    style={{ display: "block" }}
                                 />
                             </div>
-                            <div className="absolute inset-0 bg-[hsl(35,90%,55%,0.1)] opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10 pointer-events-none"></div>
+                            <div className="pt-3 pb-1 border-l-2 border-[hsl(35,90%,55%)] pl-3 mt-2">
+                                <h4 className="font-bold uppercase tracking-wider text-sm text-foreground">
+                                    {img.title}
+                                </h4>
+                                <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
+                                    {img.description}
+                                </p>
+                            </div>
                         </div>
                     ))}
                 </div>

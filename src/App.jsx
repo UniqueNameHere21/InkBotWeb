@@ -1,6 +1,6 @@
 import logo from "./assets/inkbot_512x512px.png";
 import splash from "./assets/splash.jpeg";
-import manual from "./assets/placeholder.pdf";
+import manual from "./assets/InkBotUserManual.pdf";
 import img1 from "./assets/one.jpeg";
 import img2 from "./assets/two.jpg";
 import img3 from "./assets/three.jpeg";
